@@ -72,10 +72,10 @@
             "language": "C",
             "license": "LGPL-2.1",
             "last_commit": "2026-11-27T16:11:57Z",
-            "open_issues": 550,
+            "open_issues": 555,
             "owner": "gphoto",
             "repo": "libgphoto2",
-            "stars": 1436,
+            "stars": 1438,
             "topics": [
               "access",
               "camera",
@@ -423,7 +423,7 @@
             "open_issues": 382,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Gallery",
-            "stars": 4033,
+            "stars": 4034,
             "topics": [
               "android",
               "android-development",
@@ -596,7 +596,7 @@
                 "open_issues": 46,
                 "owner": "mltframework",
                 "repo": "shotcut",
-                "stars": 15819,
+                "stars": 15823,
                 "topics": [
                   "cross-platform",
                   "gplv3",
@@ -698,7 +698,7 @@
                 "open_issues": 35,
                 "owner": "dyne",
                 "repo": "frei0r",
-                "stars": 594,
+                "stars": 595,
                 "topics": [
                   "dyne",
                   "linux",
@@ -742,7 +742,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:49:17.361Z",
+    "last_updated": "2026-11-29T02:57:10.648Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome free open source software & libraries for photography. Also tools for video.",
