@@ -71,8 +71,8 @@
             "id": 40043855,
             "language": "C",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-27T16:11:57Z",
-            "open_issues": 555,
+            "last_commit": "2026-11-29T15:37:51Z",
+            "open_issues": 548,
             "owner": "gphoto",
             "repo": "libgphoto2",
             "stars": 1438,
@@ -326,7 +326,7 @@
             "open_issues": 18,
             "owner": "ThibaudM",
             "repo": "timelapse-sony",
-            "stars": 141,
+            "stars": 142,
             "topics": [
               "android",
               "camera"
@@ -423,7 +423,7 @@
             "open_issues": 382,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Gallery",
-            "stars": 4034,
+            "stars": 4033,
             "topics": [
               "android",
               "android-development",
@@ -592,11 +592,11 @@
                 "id": 4118776,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T19:32:01Z",
-                "open_issues": 46,
+                "last_commit": "2026-11-29T20:56:01Z",
+                "open_issues": 45,
                 "owner": "mltframework",
                 "repo": "shotcut",
-                "stars": 15823,
+                "stars": 15835,
                 "topics": [
                   "cross-platform",
                   "gplv3",
@@ -623,7 +623,7 @@
                 "open_issues": 13,
                 "owner": "MrKepzie",
                 "repo": "Natron",
-                "stars": 1511,
+                "stars": 1510,
                 "topics": [
                   "c-plus-plus",
                   "cross-platform",
@@ -698,7 +698,7 @@
                 "open_issues": 35,
                 "owner": "dyne",
                 "repo": "frei0r",
-                "stars": 595,
+                "stars": 596,
                 "topics": [
                   "dyne",
                   "linux",
@@ -742,7 +742,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:57:10.648Z",
+    "last_updated": "2026-11-30T03:17:54.675Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome free open source software & libraries for photography. Also tools for video.",
@@ -754,7 +754,7 @@
       "open_issues": 17,
       "owner": "ibaaj",
       "repo": "awesome-OpenSourcePhotography",
-      "stars": 687,
+      "stars": 689,
       "topics": []
     },
     "original_repository_sha": "b0475ef9111fc497f5280082aee1c9b33d6e7b81",
